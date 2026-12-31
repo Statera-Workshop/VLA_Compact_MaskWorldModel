@@ -1,0 +1,17 @@
+{
+ "name": "rob4_mask_wm",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 0.4945,
+ "chance": 0.8008,
+ "first10_loss": 0.88016,
+ "last10_loss": 0.32824,
+ "gpu_h": 0.172,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-31 14:00",
+ "notes": "Mask World Model (Lou et al. 2026): video diffusion of future semantic masks instead of images, a diffusion policy reads its features. Workshop: masks are 8 clusters of the image latents, there are no mask labels; open loop, normalised actions; with the images of other frames 0.9706 (information); 20.3 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 5.3 GiB; seed 777"
+}
